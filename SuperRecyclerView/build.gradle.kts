@@ -9,7 +9,6 @@ android {
 
     defaultConfig {
         minSdk = Versions.minSdk
-        targetSdk = Versions.targetSdk
     }
 
     compileOptions {
